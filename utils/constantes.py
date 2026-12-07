@@ -1,0 +1,12 @@
+"""Paleta visual centralizada da aplicação."""
+
+BG = "#0b1020"
+PAINEL = "#121a2d"
+PAINEL_SECUNDARIO = "#172238"
+TEXTO = "#edf2ff"
+MUTED = "#91a0bd"
+ACCENT = "#6ee7d8"
+BLUE = "#7aa7ff"
+ORANGE = "#ffbf69"
+PURPLE = "#c4a7ff"
+GREEN = "#8ce99a"
