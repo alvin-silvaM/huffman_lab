@@ -145,6 +145,4 @@ Se o texto tiver apenas um caractere distinto, a árvore será formada por uma �
 
 ## 9. Declaração de uso de IA
 
-O enunciado do trabalho permite utilizar IA como apoio à construção da ferramenta, desde que o uso seja declarado no último slide. A equipe deve ajustar a declaração ao trabalho que realmente realizou. Exemplo:
-
-> Foi utilizado o ChatGPT como apoio à revisão dos códigos em busca de inconsistências/erros e à implementação da interface gráfica interativa em Python.
+O enunciado do trabalho permite utilizar IA como apoio à construção da ferramenta, desde que o uso seja declarado no último slide. Foi utilizado o ChatGPT como apoio à revisão dos códigos em busca de inconsistências/erros e à implementação da interface gráfica interativa em Python.
